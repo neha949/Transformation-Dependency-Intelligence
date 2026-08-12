@@ -1,0 +1,44 @@
+[
+  {
+    "id": "I1",
+    "name": "ERP Replacement",
+    "description": "Replace the company's legacy ERP platform with a modern cloud-based system.",
+    "resources": ["Backend Engineers", "Cloud Engineers", "Business Analysts"],
+    "depends_on": []
+  },
+  {
+    "id": "I2",
+    "name": "Customer Data Platform",
+    "description": "Create a centralized platform that brings together customer information from multiple business systems.",
+    "resources": ["Data Engineers", "Data Scientists", "Backend Engineers"],
+    "depends_on": ["I1"]
+  },
+  {
+    "id": "I3",
+    "name": "AI Customer Service",
+    "description": "Build an AI assistant that uses trusted customer information to provide personalized support.",
+    "resources": ["AI Engineers", "Data Scientists", "Backend Engineers"],
+    "depends_on": ["I2"]
+  },
+  {
+    "id": "I4",
+    "name": "Digital Commerce Channel",
+    "description": "Launch a modern web and mobile commerce experience connected to core business and customer data.",
+    "resources": ["Frontend Developers", "Backend Engineers", "UX Designers"],
+    "depends_on": ["I2"]
+  },
+  {
+    "id": "I5",
+    "name": "Supply Chain Automation",
+    "description": "Automate inventory, warehouse, and supply chain processes using integrated digital systems.",
+    "resources": ["Automation Engineers", "Backend Engineers", "Cloud Engineers"],
+    "depends_on": ["I1"]
+  },
+  {
+    "id": "I6",
+    "name": "Workforce Transformation",
+    "description": "Train employees on new digital systems and introduce technology-focused operating practices.",
+    "resources": ["HR Team", "Trainers", "Business Analysts"],
+    "depends_on": ["I1"]
+  }
+]
